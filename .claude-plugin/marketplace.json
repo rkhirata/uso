@@ -1,0 +1,12 @@
+{
+  "name": "rkhirata-mods",
+  "description": "Ricardo's Claude Code mods.",
+  "owner": { "name": "Ricardo" },
+  "plugins": [
+    {
+      "name": "uso",
+      "source": "./",
+      "description": "Context fill, 5-hour and weekly limits, prompt cache time left and session cost, above or under the prompt. Switch with /weather."
+    }
+  ]
+}

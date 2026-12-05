@@ -1,0 +1,6 @@
+{
+  "name": "uso",
+  "version": "0.6.0",
+  "author": { "name": "Ricardo" },
+  "description": "Context fill with its weather, 5-hour and weekly limits with reset countdowns, prompt cache time left and session cost: pills above the prompt, a text line under it, or both. Switch with /weather."
+}
