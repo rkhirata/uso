@@ -1,6 +1,10 @@
 {
   "name": "uso",
-  "version": "0.6.0",
-  "author": { "name": "Ricardo" },
-  "description": "Context fill with its weather, 5-hour and weekly limits with reset countdowns, prompt cache time left and session cost: pills above the prompt, a text line under it, or both. Switch with /weather."
+  "version": "0.6.1",
+  "description": "Context fill with its weather, 5-hour and weekly limits with reset countdowns, prompt cache time left and session cost: pills above the prompt, a text line under it, or both. Switch with /weather.",
+  "author": { "name": "Ricardo (rkhirata)", "url": "https://github.com/rkhirata" },
+  "homepage": "https://github.com/rkhirata/uso",
+  "repository": "https://github.com/rkhirata/uso",
+  "license": "MIT",
+  "keywords": ["usage", "context", "rate-limits", "prompt-cache", "cost", "status-line"]
 }

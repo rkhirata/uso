@@ -1,7 +1,7 @@
 {
   "name": "rkhirata-mods",
-  "description": "Ricardo's Claude Code mods.",
-  "owner": { "name": "Ricardo" },
+  "description": "Claude Code mods by rkhirata.",
+  "owner": { "name": "Ricardo (rkhirata)", "url": "https://github.com/rkhirata" },
   "plugins": [
     {
       "name": "uso",
